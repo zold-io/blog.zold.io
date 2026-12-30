@@ -63,7 +63,6 @@ article,
 
 header,
 footer {
-  @extend %desktop;
   text-align: center;
 
   a {
@@ -97,6 +96,7 @@ header {
 }
 
 footer {
+  @extend %desktop;
   @extend %small;
   color: silver;
 }
