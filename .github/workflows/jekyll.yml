@@ -26,3 +26,4 @@ jobs:
       - run: bundle config set --global path "$(pwd)/vendor/bundle"
       - run: bundle install --no-color
       - run: bundle exec jekyll build
+      - run: python3 _tests/metadata.py

@@ -7,7 +7,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta charset="utf-8"/>
-    <meta name="description" content="{{ page.description | split: ' ' | join: ' ' }}"/>
+    <meta name="description" content="{{ page.description | split: ' ' | join: ' ' | escape }}"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <link rel="shortcut icon" href="/images/logo-64.png"/>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yegor256/tacit@v1.9.7/dist/tacit-css.min.css"/>
@@ -18,8 +18,8 @@
     {% endif %}
     <meta name="twitter:creator" content="@0crat"/>
     <meta name="twitter:site" content="@0crat"/>
-    <meta name="twitter:title" property="og:title" content="{{ page.title }}"/>
-    <meta name="twitter:description" property="og:description" content="{{ page.description | split: ' ' | join: ' '  }}"/>
+    <meta name="twitter:title" property="og:title" content="{{ page.title | escape }}"/>
+    <meta name="twitter:description" property="og:description" content="{{ page.description | split: ' ' | join: ' ' | escape }}"/>
     <meta name="twitter:url" property="og:url" content="{{ site.url }}{{ page.url }}"/>
     <meta name="telegram:channel" content="zold_io"/>
     <meta name='og:image' content='{{ site.url }}/images/ledger.jpg'/>
