@@ -19,6 +19,9 @@ layout: default
         <i class="icon icon-linkedin notranslate" aria-hidden="true"></i>
         <a href="https://linkedin.com/in/{{ page.author.linkedin }}">{{ page.author.name }}</a>
       {% endif %}
+      {% unless page.author.twitter or page.author.linkedin %}
+        {{ page.author.name | escape }}
+      {% endunless %}
     </li>
     <li>
       <time itemprop="datePublished" datetime="{{ page.date | date_to_xmlschema }}">
