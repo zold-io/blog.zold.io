@@ -26,3 +26,7 @@ jobs:
       - run: bundle config set --global path "$(pwd)/vendor/bundle"
       - run: bundle install --no-color
       - run: bundle exec jekyll build
+      - run: |
+          for test in _test/*.rb; do
+            bundle exec ruby "$test" || exit 1
+          done

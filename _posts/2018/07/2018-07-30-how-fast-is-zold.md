@@ -119,7 +119,7 @@ Ergo, the value of _P_ for 50,000 wallet modifications with a single transaction
 in each one, would be equal to:
 
 <p style="text-align:center">
-<img src='https://latex.codecogs.com/svg.latex?P%3D50ms+50000%5Ctimes%200.01%5Cmu%20s+350ms=900ms'
+<img src='https://latex.codecogs.com/svg.latex?P%3D50ms+50000%5Ctimes%2010%5Cmu%20s+350ms=900ms'
   alt='equation' class='equation'/>
 </p>
 
